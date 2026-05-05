@@ -1,0 +1,123 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+    margin: 0;
+    padding: 0;
+    background: #5e6582;
+    color: #1f2a44;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+.wrapper {
+    width: 92%;
+    max-width: 1080px;
+    margin: 0 auto;
+    background: #eaeff7;
+}
+header { background: #9ea5a9; padding: 18px; }
+#head1 h1 { margin: 0; color: #2954aa; }
+#head1 p, #head2 { margin: 6px 0 0 0; }
+h2, h3 {
+    color: #2954aa;
+    text-shadow: 1px 1px 2px #999999;
+    border-bottom: 2px solid #2954aa;
+    padding-bottom: 4px;
+}
+img { max-width: 100%; height: auto; border: 0; }
+a { color: #2954aa; text-decoration: none; }
+a:hover, a:focus { text-decoration: underline; }
+nav { background: #d8dee7; }
+nav ul { list-style: none; margin: 0; padding: 0; }
+nav li { border-bottom: 1px solid #9ea5a9; }
+nav a { display: block; padding: 14px 12px; font-weight: bold; }
+nav a:hover, nav a:focus, nav a.active { background: #ffffff; }
+main { background: #ffffff; padding: 20px; }
+section { margin-bottom: 24px; }
+.card {
+    background: #f8fbff;
+    border: 1px solid #9ea5a9;
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 20px;
+}
+.hero-image {
+    display: block;
+    width: 100%;
+    max-height: 420px;
+    object-fit: contain;
+    background: #edf3ff;
+    border-radius: 12px;
+    border: 1px solid #b9c2d4;
+    padding: 8px;
+}
+.button-link, .form-actions input[type="submit"], .form-actions input[type="reset"], .slider-btn {
+    border: none;
+    border-radius: 8px;
+    padding: 12px 18px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 1rem;
+}
+.button-link { display: inline-block; background: #2954aa; color: #ffffff; }
+.button-link:hover, .button-link:focus { text-decoration: none; opacity: 0.92; }
+.top-link { text-align: center; margin-top: 24px; }
+footer { background: #9ea5a9; padding: 14px; text-align: center; }
+.clear { clear: both; }
+.home-grid, .info-grid, .form-grid { display: grid; grid-template-columns: 1fr; gap: 18px; }
+.quick-facts ul { padding-left: 20px; }
+.slideshow { max-width: 820px; margin: 0 auto 24px auto; }
+.slideshow-frame {
+    position: relative;
+    min-height: 420px;
+    background: #edf3ff;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid #b9c2d4;
+}
+.slide { display: none; }
+.slide.active { display: block; }
+.slide img {
+    display: block;
+    width: 100%;
+    height: 420px;
+    object-fit: contain;
+    background: #edf3ff;
+}
+.slide-caption { background: rgba(31, 42, 68, 0.78); color: #ffffff; padding: 14px; }
+.slider-controls { display: flex; justify-content: center; gap: 10px; margin-top: 12px; }
+.slider-btn { background: #d6dde8; color: #22304f; }
+.page-intro { font-size: 1.05rem; }
+.contact-box p { margin: 8px 0; }
+.shoe-list { padding-left: 20px; }
+.form-intro { margin-bottom: 18px; }
+.donate-card { max-width: 780px; margin: 0 auto; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12); }
+.donate-form fieldset { border: 1px solid #b5bdc9; border-radius: 10px; margin: 0 0 18px 0; padding: 15px; background: #ffffff; }
+.donate-form legend { color: #2954aa; font-weight: bold; padding: 0 8px; }
+.donate-form label, .field-label { display: block; margin-bottom: 6px; font-weight: bold; color: #2d3b5f; }
+.donate-form input[type="text"], .donate-form input[type="email"], .donate-form input[type="tel"], .donate-form input[type="date"], .donate-form input[type="number"], .donate-form input[type="password"], .donate-form select {
+    width: 100%; padding: 11px; border: 1px solid #9ea5a9; border-radius: 8px; font-size: 1rem; background: #f9fbff;
+}
+.radio-row label, .checkbox-row label { display: inline-block; margin: 4px 18px 4px 0; font-weight: normal; }
+.radio-row input, .checkbox-row input { margin-right: 6px; }
+.form-actions { text-align: center; }
+.form-actions input[type="submit"] { background: #2954aa; color: #ffffff; }
+.form-actions input[type="reset"] { background: #d6dde8; color: #22304f; }
+.form-note, .form-message { text-align: center; }
+.form-message { min-height: 24px; font-weight: bold; color: #2954aa; }
+.donation-preview { margin-top: 20px; background: #edf3ff; }
+.donation-preview p { margin: 8px 0; }
+@media screen and (min-width: 800px) {
+    #head1 { float: left; width: 68%; }
+    #head2 { float: right; width: 30%; text-align: right; }
+    nav { float: left; width: 20%; }
+    main { float: left; width: 80%; }
+    .home-grid, .info-grid, .form-grid { grid-template-columns: 1fr 1fr; }
+}
+@media screen and (max-width: 799px) {
+    nav li { text-align: center; }
+    .slideshow-frame, .slide img { min-height: 280px; height: 280px; }
+}
+@media print {
+    header, nav, footer, .slider-controls, .top-link, .button-link, .form-actions, .form-note, .form-message { display: none; }
+    body, .wrapper, main { background: #ffffff; width: 100%; }
+}
